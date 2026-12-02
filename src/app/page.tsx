@@ -43,7 +43,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid items-stretch gap-6 md:grid-cols-3">
           {services.map((service, index) => (
             <ServiceCard
               key={service.name}

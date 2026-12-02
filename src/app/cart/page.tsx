@@ -81,7 +81,7 @@ export default function CartPage() {
       const orderDetails = cartItems
         .map(
           (item) =>
-            `${item.name} x ${item.quantity} - $${(
+            `${item.name} x ${item.quantity} - ₦${(
               item.price * item.quantity
             ).toLocaleString("en-NG")}`,
         )
@@ -99,7 +99,7 @@ Phone: ${customerPhone}
 Order Details:
 ${orderDetails}
 
-Total: $${total.toLocaleString("en-NG")}
+Total: ₦${total.toLocaleString("en-NG")}
 
 Please let me know the next steps.`;
 

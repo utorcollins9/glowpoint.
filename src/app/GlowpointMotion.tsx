@@ -122,7 +122,7 @@ export function ServiceCard({
       transition={{ duration: 0.6, delay: index * 0.15, ease: "easeOut" }}
       whileHover={{ y: -8, scale: 1.02 }}
       whileTap={{ scale: 0.98 }}
-      className="rounded-2xl border border-[#eaded4] bg-white p-6 shadow-sm transiton-colors hover:border-[#bd806b] hover:shadow-lg"
+      className="flex h-full flex-col rounded-2xl border border-[#eaded4] bg-white p-6 shadow-sm transition-colors hover:border-[#bd806b] hover:shadow-lg"
     >
       <div className="mb-4 flex items-center justify-between">
         <span className="text-xl text-[#bd806b]">⭐</span>
@@ -138,7 +138,7 @@ export function ServiceCard({
       <Link
         href={`/booking?service=${encodeURIComponent(title)}`}
         rel="noopener noreferrer"
-        className="mt-6 inline-block rounded-full bg-[#30251f] px-5 py-3 text-sm text-white transition hover:bg-[#bd806b]"
+       className="mt-auto inline-block w-fit rounded-full bg-[#30251f] px-5 py-3 text-sm text-white transition hover:bg-[#bd806b]"
       >
         Book this service
       </Link>
